@@ -6,5 +6,5 @@ Here are the blog posts that I've found with different views on the implementati
 * http://natpryce.com/articles/000807.html
 * http://claysnow.co.uk/recycling-tests-in-tdd/
 * http://alistair.cockburn.us/Thinking+before+programming
-* http://ronjeffries.com/articles/diamond/diamond.html
+* http://ronjeffries.com/articles/tdd-diamond/
 * http://blog.gdinwiddie.com/2014/11/30/another-approach-to-the-diamond-kata/
