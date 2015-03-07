@@ -8,5 +8,3 @@ Here are the blog posts that I've found with different views on the implementati
 * http://alistair.cockburn.us/Thinking+before+programming
 * http://ronjeffries.com/articles/diamond/diamond.html
 * http://blog.gdinwiddie.com/2014/11/30/another-approach-to-the-diamond-kata/
-
-Here are my Thoughts
